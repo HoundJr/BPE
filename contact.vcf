@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Clancy Baskerville
+ORG:Baskerville Precision Engineering
+TEL;TYPE=WORK,VOICE:+61488996594
+EMAIL:clancy@baskervilleprecisionengineering.com.au
+URL:https://baskervilleprecisionengineering.com.au
+ADR;TYPE=WORK:;;1 Winston Rd;Sheldon;QLD;4157;Australia
+END:VCARD
